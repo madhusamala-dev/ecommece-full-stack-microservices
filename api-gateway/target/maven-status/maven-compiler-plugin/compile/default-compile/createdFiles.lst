@@ -1,0 +1,8 @@
+com\ecommerce\gateway\ApiGatewayApplication.class
+com\ecommerce\gateway\handler\FallbackController.class
+com\ecommerce\gateway\filter\JwtValidationGatewayFilterFactory.class
+com\ecommerce\gateway\filter\RequestLoggingGatewayFilterFactory$Config.class
+com\ecommerce\gateway\config\OpenApiConfig.class
+com\ecommerce\gateway\filter\RequestLoggingGatewayFilterFactory.class
+com\ecommerce\gateway\config\GatewayConfig.class
+com\ecommerce\gateway\filter\JwtValidationGatewayFilterFactory$Config.class

@@ -1,0 +1,15 @@
+com\ecommerce\notification\config\RabbitMQConfig.class
+com\ecommerce\notification\event\PaymentSuccessEvent$PaymentSuccessEventBuilder.class
+com\ecommerce\notification\event\WelcomeEvent.class
+com\ecommerce\notification\event\ForgotPasswordEvent.class
+com\ecommerce\notification\event\WelcomeEvent$WelcomeEventBuilder.class
+com\ecommerce\notification\event\OtpEvent$OtpEventBuilder.class
+com\ecommerce\notification\event\PaymentSuccessEvent.class
+com\ecommerce\notification\service\EmailService.class
+com\ecommerce\notification\event\OtpEvent.class
+com\ecommerce\notification\event\ForgotPasswordEvent$ForgotPasswordEventBuilder.class
+com\ecommerce\notification\event\OrderCreatedEvent.class
+com\ecommerce\notification\consumer\NotificationConsumer.class
+com\ecommerce\notification\config\OpenApiConfig.class
+com\ecommerce\notification\NotificationServiceApplication.class
+com\ecommerce\notification\event\OrderCreatedEvent$OrderCreatedEventBuilder.class

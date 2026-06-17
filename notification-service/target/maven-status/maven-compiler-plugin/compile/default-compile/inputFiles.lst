@@ -1,0 +1,10 @@
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\config\OpenApiConfig.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\config\RabbitMQConfig.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\consumer\NotificationConsumer.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\event\ForgotPasswordEvent.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\event\OrderCreatedEvent.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\event\OtpEvent.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\event\PaymentSuccessEvent.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\event\WelcomeEvent.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\NotificationServiceApplication.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\notification-service\src\main\java\com\ecommerce\notification\service\EmailService.java

@@ -1,0 +1,6 @@
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\api-gateway\src\main\java\com\ecommerce\gateway\ApiGatewayApplication.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\api-gateway\src\main\java\com\ecommerce\gateway\config\GatewayConfig.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\api-gateway\src\main\java\com\ecommerce\gateway\config\OpenApiConfig.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\api-gateway\src\main\java\com\ecommerce\gateway\filter\JwtValidationGatewayFilterFactory.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\api-gateway\src\main\java\com\ecommerce\gateway\filter\RequestLoggingGatewayFilterFactory.java
+D:\TrainingMug\st_school\practice\springboot-workspace\ecommerce-full-stack-microservices\api-gateway\src\main\java\com\ecommerce\gateway\handler\FallbackController.java
